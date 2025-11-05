@@ -137,32 +137,32 @@ Agent: [Executes commands, verifies, documents the change]
 
 ## Development Roadmap
 
-### Phase 1: Passive Analysis (Week 1)
-- [ ] Install all required packages on Steam Deck
-- [ ] Test USB-C ethernet adapter recognition
-- [ ] Create basic passive scanning script
-- [ ] Validate CDP/LLDP detection
-- [ ] Test VLAN tagging detection
+### Phase 1: Passive Analysis
+- [x] Install all required packages on Steam Deck
+- [x] Test USB-C ethernet adapter recognition
+- [x] Create basic passive scanning script
+- [x] Validate CDP/LLDP detection
+- [x] Test VLAN tagging detection
 
-### Phase 2: Active Scanning (Week 2)
-- [ ] Build network discovery script
+### Phase 2: Active Scanning
+- [x] Build network discovery script
 - [ ] Create comprehensive nmap scanning profiles
 - [ ] Add report generation
 - [ ] Build simple web UI (optional)
 
-### Phase 3: tmux Layout (Week 2)
+### Phase 3: tmux Layout
 - [ ] Design optimal 4-pane layout
 - [ ] Create tmux configuration
 - [ ] Add keyboard shortcuts
 - [ ] Test on Steam Deck controls
 
-### Phase 4: SSH Integration (Week 3)
+### Phase 4: SSH Integration
 - [ ] Build SSH connection manager
 - [ ] Create device type detection
 - [ ] Add session recording
 - [ ] Implement expect-style automation
 
-### Phase 5: LLM Agent (Week 4+)
+### Phase 5: LLM Agent
 - [ ] Design agent prompt/instructions
 - [ ] Build CLI parser for common devices (Cisco, Juniper, etc.)
 - [ ] Implement safety checks
