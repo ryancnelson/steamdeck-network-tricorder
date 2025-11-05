@@ -1,0 +1,125 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Network Port Analysis: enp4s0f3u1u3
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Timestamp: Wed Nov  5 03:28:19 PM PST 2025
+Logfile: /home/deck/network-tricorder/logs/port-analysis-enp4s0f3u1u3-20251105-152819.log
+
+▶ Interface Information
+23: enp4s0f3u1u3: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP group default qlen 1000
+    link/ether 00:e0:4c:68:14:73 brd ff:ff:ff:ff:ff:ff
+    inet 192.168.20.205/24 brd 192.168.20.255 scope global dynamic noprefixroute enp4s0f3u1u3
+       valid_lft 3565sec preferred_lft 3565sec
+    inet6 fda1:2455:d2ba:4249:290:22c3:de5c:944f/64 scope global dynamic noprefixroute 
+       valid_lft 1800sec preferred_lft 1800sec
+    inet6 fe80::1516:1a00:35a:e5b5/64 scope link noprefixroute 
+       valid_lft forever preferred_lft forever
+
+Link Status:
+  Speed: 1000Mb/s
+  Duplex: Full
+  Auto-negotiation: on
+  Link detected: yes
+
+▶ CDP/LLDP Discovery (30s timeout)
+Listening for LLDP packets...
+✓ LLDP data found:
+-------------------------------------------------------------------------------
+LLDP neighbors:
+-------------------------------------------------------------------------------
+Interface:    wlan0, via: LLDP, RID: 2, Time: 0 day, 00:13:07
+  Chassis:     
+    ChassisID:    mac 3e:04:34:e0:91:25
+    SysName:      minnie-2.local
+    SysDescr:      Darwin 24.6.0 Darwin Kernel Version 24.6.0: Mon Jul 14 11:30:30 PDT 2025; root:xnu-11417.140.69~1/RELEASE_ARM64_T6020 arm64
+    MgmtIP:       192.168.20.156
+    MgmtIface:    19
+    MgmtIP:       fda1:2455:d2ba:4249:6e:8d4a:1ed0:2eac
+    MgmtIface:    19
+    Capability:   Bridge, on
+    Capability:   Router, off
+    Capability:   Wlan, on
+    Capability:   Station, off
+  Port:        
+    PortID:       mac b6:9e:e2:d2:91:d1
+    PortDescr:    en1
+    TTL:          120
+-------------------------------------------------------------------------------
+
+▶ Checking for CDP packets
+Listening for CDP broadcasts...
+✓ CDP packets captured to: /home/deck/network-tricorder/captures/cdp-enp4s0f3u1u3-20251105-152819.pcap
+No CDP data in capture
+
+▶ VLAN Detection (30s)
+Listening for 802.1Q VLAN tagged packets...
+✓ VLAN traffic captured
+Detected VLANs:
+
+▶ DHCP Discovery
+Requesting DHCP configuration...
+DHCPOFFER of 192.168.20.202 from 192.168.20.254
+bound to 192.168.20.202 -- renewal in 1707 seconds.
+✓ DHCP offer received
+
+DHCP Configuration:
+  inet 192.168.20.205/24 brd 192.168.20.255 scope global dynamic noprefixroute enp4s0f3u1u3
+  inet 192.168.20.202/24 brd 192.168.20.255 scope global secondary enp4s0f3u1u3
+
+Default Gateway:
+  default via 192.168.20.254 dev enp4s0f3u1u3
+  default via 192.168.20.254 dev enp4s0f3u1u3 proto dhcp src 192.168.20.205 metric 101
+
+DNS Servers:
+  nameserver 1.1.1.1
+  nameserver 8.8.8.8
+
+▶ Spanning Tree (STP/RSTP) Detection
+Listening for BPDU packets...
+⚠ No STP/RSTP BPDUs detected
+
+▶ Local Network Discovery
+Scanning subnet: 192.168.20.205/24
+192.168.20.202/24
+Running nmap ping scan...
+
+▶ Traffic Sample (10 seconds)
+Capturing traffic to: /home/deck/network-tricorder/captures/traffic-enp4s0f3u1u3-20251105-152819.pcap
+100 packets captured
+147 packets received by filter
+✓ Traffic captured
+
+Top protocols:
+
+===================================================================
+Protocol Hierarchy Statistics
+Filter: 
+
+eth                                      frames:100 bytes:19501
+  ip                                     frames:39 bytes:12404
+    udp                                  frames:23 bytes:8134
+      ssdp                               frames:9 bytes:2254
+      mdns                               frames:7 bytes:2968
+      data                               frames:7 bytes:2912
+    tcp                                  frames:16 bytes:4270
+      http                               frames:4 bytes:3247
+        xml                              frames:2 bytes:2648
+          tcp.segments                   frames:1 bytes:1365
+  ipv6                                   frames:3 bytes:2645
+    udp                                  frames:3 bytes:2645
+      mdns                               frames:3 bytes:2645
+  arp                                    frames:40 bytes:2364
+  ieee1905                               frames:14 bytes:1848
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Analysis Complete
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Results saved to: /home/deck/network-tricorder/logs/port-analysis-enp4s0f3u1u3-20251105-152819.log
+Packet captures in: /home/deck/network-tricorder/captures
+
+Next steps:
+  • Review captures: wireshark /home/deck/network-tricorder/captures/*.pcap
+  • Full port scan: sudo nmap -p- 192.168.20.205
+192.168.20.202
+  • Connect to switch: ssh admin@<switch-ip>
+
+✓ Port analysis finished successfully!
+
