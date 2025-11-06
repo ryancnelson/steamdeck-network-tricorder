@@ -4,6 +4,14 @@ A Steam Deck-based portable network diagnostics and configuration tool.
 
 > **⚠️ Work in Progress**: This project is actively under development. Phase 1 (passive network analysis) is complete and tested. Active scanning tools are partially implemented. LLM agent integration (Phase 5) is planned but not yet started.
 
+## Origin Story
+
+This project was born from the confluence of two things:
+1. A deep appreciation for the Steam Deck OLED's excellent controls and screen
+2. Misplacing my awesome [Netool.io Pro2](https://netool.io/) device right before a trip
+
+If you can't find your network diagnostics tool, why not turn your gaming handheld into one?
+
 ## Concept
 
 Transform the Steam Deck into a powerful network engineer's field device combining:
