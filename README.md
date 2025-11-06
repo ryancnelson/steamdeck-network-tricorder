@@ -6,9 +6,9 @@ A Steam Deck-based portable network diagnostics and configuration tool.
 
 ## Origin Story
 
-This project was born from the confluence of two things:
-1. A deep appreciation for the Steam Deck OLED's excellent controls and screen
-2. Misplacing my awesome [Netool.io Pro2](https://netool.io/) device right before a trip
+This project was born and (then vibe-coded) after the confluence of two events:
+1. Me having a deep appreciation for the Steam Deck OLED's excellent controls and screen
+2. Me misplacing my awesome [Netool.io Pro2](https://netool.io/) device right before a trip
 
 If you can't find your network diagnostics tool, why not turn your gaming handheld into one?
 
